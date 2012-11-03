@@ -2,3 +2,5 @@ Welcome to the sandbox wiki!
 
 http://www.google.com[Google]
 `MonkeyDevice` is the main entry point
+
+NOTE: 千萬注意
