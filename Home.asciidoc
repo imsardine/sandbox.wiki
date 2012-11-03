@@ -1,7 +1,8 @@
 Welcome to the sandbox wiki!
 
-http://www.google.com[Google]
-`MonkeyDevice` is the main entry point
+* http://www.google.com[Google]
+* `MonkeyDevice` is the main entry point
+  ** link:NewPage[New Page]
 
 NOTE: 千萬注意
 
