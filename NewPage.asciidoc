@@ -10,4 +10,6 @@ for item in items
     print items
 --------------------------------------------
 
+NOTE: 要注遏
+
 link:Home[Home]
