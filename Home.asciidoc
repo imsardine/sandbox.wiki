@@ -10,6 +10,8 @@ Welcome to the sandbox wiki!
 
 NOTE: 千萬注意
 
+link:OtherPage[]
+
 [[hello]]
 == Hello ==
 很好，`MonkeyDevice` 也要注意 ++startActivity++。
