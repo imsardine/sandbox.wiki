@@ -1,3 +1,5 @@
+:source-highlighter: pygments
+
 Welcome to the sandbox wiki!
 
 * http://www.google.com[Google]
@@ -7,3 +9,27 @@ Welcome to the sandbox wiki!
 NOTE: [[Hello|千萬注意]]
 
 很好，`MonkeyDevice` 也要注意 ++startActivity++。
+
+[source]
+---------------------------------------------
+#!/usr/bin/env python
+import logging, os, os.path as path
+
+logger = logging.getLogger(__name__)
+
+def main():
+    docs = []
+    for dirpath, dirnames, filenames in os.walk(os.getcwd()):
+        for filename in filenames:
+            if not filename.endswith('.txt'): continue
+            docs.append(path.join(dirpath, filename))
+    for doc in docs:
+        print doc
+    print len(docs), 'documents'
+
+class 
+
+if __name__ == '__main__':
+    logging.basicConfig(level=logging.INFO, format='%(asctime)s [%(threadName)s] %(levelname)-6s %(name)s - %(message)s')
+    main()
+---------------------------------------------
