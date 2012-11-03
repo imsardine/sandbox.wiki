@@ -15,4 +15,6 @@ for item in items <1>
 
 NOTE: 要注遏
 
+link:OtherPage[]
+
 link:Home[Home]
