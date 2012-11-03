@@ -4,3 +4,5 @@ http://www.google.com[Google]
 `MonkeyDevice` is the main entry point
 
 NOTE: 千萬注意
+
+很好，`MonkeyDevice` 也要注意 ++startActivity++。
