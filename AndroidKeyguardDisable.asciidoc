@@ -2,7 +2,7 @@
 :icons:
 :blogpost-categories: android,test
 
-測試過程中要避免螢幕自動上鎖？
+測試過程中要避免螢幕自動上鎖？...
 
 有的手機會在 Settings > Applications > Developement 下提供 "Stay awake" 的選項，再不然也可以透過 Settings > Display > Screen timeout 設定永遠不關閉螢幕來達成類似的目的。但偏偏有些手機這兩個選項都沒有提供...
 
