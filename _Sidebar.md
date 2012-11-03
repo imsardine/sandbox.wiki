@@ -1,3 +1,3 @@
 TOC
 
-[[OtherPage]]
+[[_TOC_]]
