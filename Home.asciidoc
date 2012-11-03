@@ -4,6 +4,6 @@ Welcome to the sandbox wiki!
 * `MonkeyDevice` is the main entry point
   ** link:wiki/NewPage[New Page]
 
-NOTE: 千萬注意
+NOTE: [[Hello|千萬注意]]
 
 很好，`MonkeyDevice` 也要注意 ++startActivity++。
