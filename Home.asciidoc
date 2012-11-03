@@ -2,7 +2,7 @@ Welcome to the sandbox wiki!
 
 * http://www.google.com[Google]
 * `MonkeyDevice` is the main entry point
-  ** link:NewPage[New Page]
+  ** link:wiki/NewPage[New Page]
 
 NOTE: 千萬注意
 
