@@ -7,3 +7,5 @@
 -----
 
 [[images/tiger.png]]
+
+![text](images/tiger.png)
